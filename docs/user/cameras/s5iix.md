@@ -40,25 +40,29 @@ The camera joins **your** Wi-Fi, for example at home or from a travel router. Yo
 
 **On the camera, once:**
 
-1. **MENU/SET → Setup → IN/OUT → Wi-Fi → Wi-Fi Function → New Connection → Remote Shooting & View**
-   Depending on the firmware the last entry is called *Control with Smartphone*.
-2. The camera now shows its own network name. **Do not join it.** Press the **DISP.** button instead. This step is easy to miss, and without it the camera only offers a direct connection.
-3. Choose **Via Network**.
-4. Choose **From List**. The camera searches for networks. **DISP.** searches again.
-5. Choose your Wi-Fi, enter its password, then *Set*. (*WPS* is the alternative if your router has such a button.)
-6. The camera connects and waits. Leave it on this screen.
+1. Press **MENU/SET** and go to **Setup** (wrench) **→ IN/OUT → LAN / Wi-Fi**.
+2. Choose **Wi-Fi Function**. (*LAN / Wi-Fi Setup* below it is for passwords and names, you do not need it here.)
+3. Choose **Control With Smartphone**. The two entries below it, *Select a destination from History* and *from Favorite*, are for later.
+4. The camera asks you to scan a QR code or to enter its password on a phone. **Do neither.** This would be the direct connection for a single device. Look at the bottom of the screen: next to **DISP.** it says "Change method". Press **DISP.**
+5. The screen "Select a connection method" offers **Via Network** and *Direct*. Choose **Via Network**.
+6. The first time: choose **From List**, pick your Wi-Fi, enter its password, then *Set*. **DISP.** searches again. (*WPS* is the alternative if your router has such a button.)
+   If the camera already knows a network, it skips this step and connects at once. The wrong one? Press **DISP.** ("Change destination") while it is connecting.
+7. The camera shows the name of your Wi-Fi and "Connecting…".
+8. "The network connection is complete" appears, and the camera asks you to start LUMIX Sync. **Do not start LUMIX Sync.** The camera is now waiting for any app, also for this one. Leave it on this screen.
+
+> Your menu looks different? Panasonic's instructions describe another way, probably from an earlier firmware: **Wi-Fi → Wi-Fi Function → New Connection → Remote Shooting & View**, then **DISP.** as well. The hints next to DISP. are translated from a German menu, the English wording may differ slightly.
 
 **In the app:**
 
-7. Connect your computer to the **same** Wi-Fi.
-8. **Cameras → Search network**. It takes a few seconds.
-9. Press **Connect** next to the S5IIX.
-10. If the camera asks, choose **Yes** on its display.
-11. The camera may show playback for a moment. Wait about 10 seconds and do not press anything.
+9. Connect your computer to the **same** Wi-Fi.
+10. **Cameras → Search network**. It takes a few seconds.
+11. Press **Connect** next to the S5IIX.
+12. If the camera asks, choose **Yes** on its display.
+13. The camera may show playback for a moment. Wait about 10 seconds and do not press anything.
 
 **It worked if** you see the live picture and the green dot next to the name.
 
-**Next time** steps 1 to 3 are enough, the camera remembers the network. To choose another one, press **DISP.** after *Via Network*.
+**Next time** go through steps 1 to 5. The camera remembers the network and connects by itself.
 
 More than one camera? → [Several Lumix in one network](../multicam-own-network.md)
 
@@ -66,8 +70,8 @@ More than one camera? → [Several Lumix in one network](../multicam-own-network
 
 Good for **one** camera on the road.
 
-1. **MENU/SET → Setup → IN/OUT → Wi-Fi → Wi-Fi Function → New Connection → Remote Shooting & View**
-2. The camera shows its network name (SSID) and, if switched on, a password. You switch the password on under **MENU/SET → Setup → IN/OUT → Wi-Fi → Wi-Fi Setup → Wi-Fi Password**. Without it anybody nearby can join.
+1. **MENU/SET → Setup → IN/OUT → LAN / Wi-Fi → Wi-Fi Function → Control With Smartphone**
+2. The camera shows its network name (SSID) and, if switched on, a password. You switch the password on under **LAN / Wi-Fi Setup → Wi-Fi Password**. Without it anybody nearby can join.
 3. Join this network on your computer, like any other Wi-Fi. "No internet" is correct.
 4. In the app: **Cameras → Search network**, then **Connect**.
 5. If the camera asks, choose **Yes**.
@@ -83,7 +87,7 @@ Good for **one** camera on the road.
 ### The camera stays in playback and then reports "busy"
 
 - **What we saw:** the S5IIX had waited for several minutes. It rejected recording mode with `err_critical` and answered every further attempt with `err_busy`. We suspect that it was asleep, but did not measure that.
-- **What to do:** press the shutter button halfway, or switch the camera off and on, then start *Remote Shooting & View* again. Switch sleep mode off, so that it does not happen again.
+- **What to do:** press the shutter button halfway, or switch the camera off and on, then choose *Control With Smartphone → DISP. → Via Network* again. Switch sleep mode off, so that it does not happen again.
 
 ### The USB cable was pulled while recording
 
@@ -99,9 +103,9 @@ Good for **one** camera on the road.
 | "Connected, but no picture (camera in the menu or in playback?)" | menu or playback | Press the shutter button halfway |
 | "No Lumix at this address. Is the camera on and in the same Wi-Fi?" | different networks, a guest network, or the camera sleeps | Same network for both, no guest network, wake the camera |
 | "Please confirm the connection on the camera" | the camera waits for you | Choose *Yes* on its display |
-| "The camera refused …" | *No* was chosen, or the camera gave up waiting | Start *New Connection* again on the camera, then reconnect. The app never asks twice by itself, that can lock up a Lumix |
+| "The camera refused …" | *No* was chosen, or the camera gave up waiting | Choose *Control With Smartphone → DISP. → Via Network* again on the camera, then reconnect. The app never asks twice by itself, that can lock up a Lumix |
 | "The camera accepts no connection. Please restart "Remote Shooting → Via Network" there." | an old session is still open | Start the connection again on the camera, or switch it off and on |
-| "The camera does not leave playback, perhaps it is asleep …" | rejected recording mode | Shutter button halfway, or off and on, then *Remote Shooting & View* again |
+| "The camera does not leave playback, perhaps it is asleep …" | rejected recording mode | Shutter button halfway, or off and on, then *Control With Smartphone → DISP. → Via Network* again |
 | "The camera is busy. Please close the message on the camera display." | a message waits on the camera | Close it, then **Checked, release** in the app |
 | "The camera is still occupied. Please switch it off and on again." | the last connection was not ended | Off and on |
 | "Radio gap: the camera keeps recording" | short loss of the signal | Nothing, the app continues by itself |
@@ -125,4 +129,4 @@ Answered a common start about 0.5 s after the GH5 over Wi-Fi (two takes). Over U
 
 "Not tried" means exactly that. Please [report](../../../../../issues/new/choose) what you find out.
 
-Menus follow our own cameras and Panasonic's documentation: [Wi-Fi connection of the DC-S5M2X](https://av.jpn.support.panasonic.com/support/global/cs/soft/lumix_sync/en/DC-S5M2X/connect_wf.html). The wording can differ between firmware versions.
+The steps in your own Wi-Fi network were followed on the camera itself on 27 December 2026. Other menus follow Panasonic's documentation: [Wi-Fi connection of the DC-S5M2X](https://av.jpn.support.panasonic.com/support/global/cs/soft/lumix_sync/en/DC-S5M2X/connect_wf.html). The wording can differ between firmware versions.

@@ -8,7 +8,7 @@ Watch and start up to four Lumix cameras together, without cables, in your home 
 
 By default every Lumix opens a network **of its own** and waits for one phone. Your computer can only be in one Wi-Fi at a time, so this ends with a single camera.
 
-The way out is hidden behind one button: on the screen *Remote Shooting & View* press **DISP.** and choose **Via Network**. The camera then joins **your** network like any other device.
+The way out is one button that is easy to overlook: on the screen where the camera waits for a phone, press **DISP.** and choose **Via Network**. The camera then joins **your** network like any other device.
 
 ```
  default:          phone ))) camera              one camera, no internet
@@ -32,9 +32,10 @@ The way out is hidden behind one button: on the screen *Remote Shooting & View* 
 1. Switch off sleep mode. The menu for each camera is in its own instructions, see below.
 2. Turn the mode dial to video.
 3. Setup → Wi-Fi → **Wi-Fi Function → New Connection → Remote Shooting & View**
-4. Press **DISP.**
+   On the S5IIX: Setup → IN/OUT → LAN / Wi-Fi → **Wi-Fi Function → Control With Smartphone**
+4. The camera waits for a phone. Do not scan or join anything, press **DISP.**
 5. **Via Network → From List** → your Wi-Fi → password
-6. Leave the camera on the waiting screen.
+6. The camera reports that the network connection is complete and may ask you to start LUMIX Sync. Do not start it, leave the camera on this screen.
 
 Exact menus and known problems:
 
@@ -61,7 +62,7 @@ Exact menus and known problems:
 
 ## Next time
 
-Switch the cameras on, choose *New Connection → Remote Shooting & View → Via Network*. They remember the network. Then **Search network**.
+Switch the cameras on, go through the same menu up to **DISP. → Via Network**. They remember the network. Then **Search network**.
 
 ## If a camera is missing
 

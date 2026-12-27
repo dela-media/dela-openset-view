@@ -76,7 +76,7 @@ Good for **one** camera on the road.
 
 ### The menu only offers a smartphone, not my Wi-Fi
 
-- **What we saw:** after *Remote Shooting & View* the GH6 shows its own network and waits for a phone. There is no visible hint that anything else is possible.
+- **What we saw:** after *Remote Shooting & View* the GH6 shows its own network and waits for a phone. That anything else is possible is easy to overlook.
 - **What to do:** press **DISP.** on exactly this screen. Now *Via Network* and *Direct* appear.
 
 ### "The camera does not switch to recording mode" or "busy"
