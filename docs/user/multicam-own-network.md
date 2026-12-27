@@ -34,7 +34,7 @@ The way out is one button that is easy to overlook: on the screen where the came
 3. Setup → Wi-Fi → **Wi-Fi Function → New Connection → Remote Shooting & View**
    On the S5IIX: Setup → IN/OUT → LAN / Wi-Fi → **Wi-Fi Function → Control With Smartphone**
 4. The camera waits for a phone. Do not scan or join anything, press **DISP.**
-5. **Via Network → From List** → your Wi-Fi → password
+5. **Via Network → From List**. The camera lists the networks around it: pick yours, enter its password, connect. It saves both, so you do this only once.
 6. The camera reports that the network connection is complete and may ask you to start LUMIX Sync. Do not start it, leave the camera on this screen.
 
 Exact menus and known problems:
@@ -62,7 +62,7 @@ Exact menus and known problems:
 
 ## Next time
 
-Switch the cameras on, go through the same menu up to **DISP. → Via Network**. They remember the network. Then **Search network**.
+Switch the cameras on, go through the same menu up to **DISP. → Via Network**. They have saved the network and its password. Or open the saved connection under *Select a destination from History*. Then **Search network**.
 
 ## If a camera is missing
 

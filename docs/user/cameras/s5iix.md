@@ -45,8 +45,8 @@ The camera joins **your** Wi-Fi, for example at home or from a travel router. Yo
 3. Choose **Control With Smartphone**. The two entries below it, *Select a destination from History* and *from Favorite*, are for later.
 4. The camera asks you to scan a QR code or to enter its password on a phone. **Do neither.** This would be the direct connection for a single device. Look at the bottom of the screen: next to **DISP.** it says "Change method". Press **DISP.**
 5. The screen "Select a connection method" offers **Via Network** and *Direct*. Choose **Via Network**.
-6. The first time: choose **From List**, pick your Wi-Fi, enter its password, then *Set*. **DISP.** searches again. (*WPS* is the alternative if your router has such a button.)
-   If the camera already knows a network, it skips this step and connects at once. The wrong one? Press **DISP.** ("Change destination") while it is connecting.
+6. The first time: choose **From List**. The camera lists the Wi-Fi networks around it. Pick yours, enter its password and connect. (*WPS* is the alternative if your router has such a button.)
+   The camera **saves the network and its password.** From then on it skips this step and connects at once. The wrong one? Press **DISP.** ("Change destination") while it is connecting.
 7. The camera shows the name of your Wi-Fi and "Connecting…".
 8. "The network connection is complete" appears, and the camera asks you to start LUMIX Sync. **Do not start LUMIX Sync.** The camera is now waiting for any app, also for this one. Leave it on this screen.
 
@@ -62,7 +62,9 @@ The camera joins **your** Wi-Fi, for example at home or from a travel router. Yo
 
 **It worked if** you see the live picture and the green dot next to the name.
 
-**Next time** go through steps 1 to 5. The camera remembers the network and connects by itself.
+**Next time** you do not need the password again. Either go through steps 1 to 5, and the camera connects by itself, or open the saved connection under **Wi-Fi Function → Select a destination from History**.
+
+The password stays in the camera. Before you sell or lend it, reset the network settings in the setup menu.
 
 More than one camera? → [Several Lumix in one network](../multicam-own-network.md)
 
