@@ -22,7 +22,7 @@ The most useful information is always in the app under **Log**.
 
 | Problem | What helps |
 |---|---|
-| The search finds nothing | Is the camera waiting in *Remote Shooting & View*? Are both in the same network? Guest networks separate devices. On macOS, iPhone and iPad allow access to the **local network**. |
+| The search finds nothing | Is the camera waiting for a connection (*Control With Smartphone*, on the GH5 *Remote Shooting & View*)? Are both in the same network? Guest networks separate devices. On macOS, iPhone and iPad allow access to the **local network**. |
 | One camera is missing | Search again, or enter its address. The log says which networks were searched and what answered. |
 | "Please confirm the connection on the camera" | Look at the camera and choose *Yes*. |
 | "The camera refused" | Somebody chose *No*, or the camera has given up. Start *New Connection* on the camera again, then reconnect. The app does not ask twice on its own, because that can lock up the camera. |

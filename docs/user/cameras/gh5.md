@@ -116,9 +116,9 @@ That is normal for the GH5. The preview has its own frame rate, the recording ke
 | "Connected, but no picture (camera in the menu or in playback?)" | menu or playback | Press the shutter button halfway |
 | "No Lumix at this address. Is the camera on and in the same Wi-Fi?" | different networks, a guest network, or the camera sleeps | Same network for both, no guest network, wake the camera |
 | "Please confirm the connection on the camera" | the camera waits for you | Choose *Yes* on its display |
-| "The camera refused …" | *No* was chosen, or the camera gave up waiting | Start *New Connection* again on the camera, then reconnect. The app never asks twice by itself, that can lock up a Lumix |
+| "The camera refused …" | *No* was chosen, or the camera gave up waiting | Choose *New Connection → Remote Shooting & View → DISP. → Via Network* again on the camera, then reconnect. The app never asks twice by itself, that can lock up a Lumix |
 | "The camera accepts no connection. Please restart "Remote Shooting → Via Network" there." | an old session is still open | Start the connection again on the camera, or switch it off and on |
-| "The camera does not leave playback, perhaps it is asleep …" | rejected recording mode | Shutter button halfway, or off and on, then *Remote Shooting & View* again |
+| "The camera does not leave playback, perhaps it is asleep …" | rejected recording mode | Shutter button halfway, or off and on, then *New Connection → Remote Shooting & View → DISP. → Via Network* again |
 | "The camera is busy. Please close the message on the camera display." | a message waits on the camera | Close it, then **Checked, release** in the app |
 | "The camera is still occupied. Please switch it off and on again." | the last connection was not ended | Off and on |
 | "Radio gap: the camera keeps recording" | short loss of the signal | Nothing, the app continues by itself |

@@ -29,7 +29,7 @@ All of them are enforced in one place, `core/src/safety.rs`. One gate that every
 
 ## Wi-Fi
 
-- **Several cameras need *Via Network*.** A Lumix opens its own network by default. On the screen *Remote Shooting & View* press **DISP.** and it offers to join yours, see [the instructions](user/multicam-own-network.md).
+- **Several cameras need *Via Network*.** A Lumix opens its own network by default. On the screen where the camera waits for a phone press **DISP.** and it offers to join yours, see [the instructions](user/multicam-own-network.md).
 - **The GH5 hides its description.** The path starts with an id of its own that it only announces by multicast (SSDP). GH6 and S5IIX use `/Lumix/Server0/ddd`. Without the description a scan still finds the camera, but not its name: every Lumix we tried answers `GET /cam.cgi?mode=getstate`, even before pairing. The older pairing of the GH5 does not need the description, the newer one does.
 - **In playback the field `rec` is missing**, not `off`. Whoever waits for `off` waits forever. That kept our GH6 out for two versions.
 - **After pairing the camera jumps to playback by itself** after about 1.5 s. A command sent before that is lost. Wait until the mode has been stable for 2.5 s.

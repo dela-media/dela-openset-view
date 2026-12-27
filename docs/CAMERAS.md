@@ -14,7 +14,7 @@
 | GH5 | Wi-Fi, via network, macOS | yes | yes | yes | open | open | yes |
 | GH6 | Wi-Fi, direct, macOS | yes | open | open | open | open | open |
 
-Tested with S5IIX firmware 2.74 and GH6 firmware 3.01. The shutter is displayed but locked in the app on purpose.
+Tested with versions 0.1 to 0.2.6 of the app, S5IIX firmware 2.74 and GH6 firmware 3.01. **Version 0.3.1 has not been tried on a real camera yet.** The shutter is displayed but locked in the app on purpose.
 
 **Three cameras at once** (S5IIX, GH6, GH5) work over USB and over Wi-Fi, including starting and stopping together, switching off and on, and reconnecting.
 

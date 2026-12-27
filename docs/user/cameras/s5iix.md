@@ -50,7 +50,7 @@ The camera joins **your** Wi-Fi, for example at home or from a travel router. Yo
 7. The camera shows the name of your Wi-Fi and "Connecting…".
 8. "The network connection is complete" appears, and the camera asks you to start LUMIX Sync. **Do not start LUMIX Sync.** The camera is now waiting for any app, also for this one. Leave it on this screen.
 
-> Your menu looks different? Panasonic's instructions describe another way, probably from an earlier firmware: **Wi-Fi → Wi-Fi Function → New Connection → Remote Shooting & View**, then **DISP.** as well. The hints next to DISP. are translated from a German menu, the English wording may differ slightly.
+> Your menu looks different? Panasonic's instructions describe another way: **Wi-Fi → Wi-Fi Function → New Connection → Remote Shooting & View**, then **DISP.** as well. The hints next to DISP. are translated from a German menu, the English wording may differ slightly.
 
 **In the app:**
 
@@ -64,7 +64,7 @@ The camera joins **your** Wi-Fi, for example at home or from a travel router. Yo
 
 **Next time** you do not need the password again. Either go through steps 1 to 5, and the camera connects by itself, or open the saved connection under **Wi-Fi Function → Select a destination from History**.
 
-The password stays in the camera. Before you sell or lend it, reset the network settings in the setup menu.
+The password stays in the camera. Before you sell or lend it, reset the camera, see the manual of your camera.
 
 More than one camera? → [Several Lumix in one network](../multicam-own-network.md)
 

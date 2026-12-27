@@ -114,7 +114,7 @@ The GH6 sometimes reports `-1/5`, which means "unknown". The app then hides the 
 | "Connected, but no picture (camera in the menu or in playback?)" | menu or playback | Press the shutter button halfway |
 | "No Lumix at this address. Is the camera on and in the same Wi-Fi?" | different networks, a guest network, or the camera sleeps | Same network for both, no guest network, wake the camera |
 | "Please confirm the connection on the camera" | the camera waits for you | Choose *Yes* on its display |
-| "The camera refused …" | *No* was chosen, or the camera gave up waiting | Start *New Connection* again on the camera, then reconnect. The app never asks twice by itself, that can lock up a Lumix |
+| "The camera refused …" | *No* was chosen, or the camera gave up waiting | Choose *New Connection → Control With Smartphone → DISP. → Via Network* again on the camera, then reconnect. The app never asks twice by itself, that can lock up a Lumix |
 | "The camera accepts no connection. Please restart "Remote Shooting → Via Network" there." | an old session is still open | Start the connection again on the camera, or switch it off and on |
 | "The camera does not leave playback, perhaps it is asleep …" | rejected recording mode | Shutter button halfway, or off and on, then *Control With Smartphone → DISP. → Via Network* again |
 | "The camera is busy. Please close the message on the camera display." | a message waits on the camera | Close it, then **Checked, release** in the app |
