@@ -5,6 +5,8 @@
 | Page | What it answers |
 |---|---|
 | [Installation](user/installation.md) | How do I get the app onto my computer or phone? |
+| **[Several cameras in your own Wi-Fi](user/multicam-own-network.md)** | How do I watch and start several Lumix together, without cables? |
+| [S5IIX](user/cameras/s5iix.md), [GH6](user/cameras/gh6.md), [GH5](user/cameras/gh5.md) | Step by step for this camera, with every error we met |
 | [Connect over USB](user/connect-usb.md) | Which cable and which camera setting? |
 | [Connect over Wi-Fi](user/connect-wifi.md) | One camera directly, or several in one network? |
 | [Using the app](user/using-the-app.md) | What does every button do? |

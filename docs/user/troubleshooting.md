@@ -1,5 +1,7 @@
 # Troubleshooting
 
+Problems of a single model: [S5IIX](cameras/s5iix.md) · [GH6](cameras/gh6.md) · [GH5](cameras/gh5.md)
+
 > **A camera is frozen,** the display is black or no button works: take the battery out briefly. Stop testing, save the log and please tell us what you did last. This must not happen, and we want to find out why.
 
 The most useful information is always in the app under **Log**.

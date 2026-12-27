@@ -1,5 +1,7 @@
 # Connecting over USB
 
+**Step by step for your camera:** [S5IIX](cameras/s5iix.md) · [GH6](cameras/gh6.md) · [GH5](cameras/gh5.md)
+
 USB is the most reliable way: a large picture with little delay, no radio, nothing to pair.
 
 ## You need

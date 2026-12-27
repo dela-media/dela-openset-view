@@ -16,6 +16,8 @@ Many people are building an app like this on their own, from zero, for one phone
 | You want to | Start here |
 |---|---|
 | use the app on a Mac | **[Download](../../releases/latest)**, [Installation](docs/user/installation.md) |
+| **use several Lumix in your own Wi-Fi** | **[Step by step](docs/user/multicam-own-network.md)** |
+| connect my camera | [S5IIX](docs/user/cameras/s5iix.md), [GH6](docs/user/cameras/gh6.md), [GH5](docs/user/cameras/gh5.md) |
 | know how Lumix cameras behave | **[What we learned](docs/KNOWLEDGE.md)**, [Wi-Fi protocol](docs/PROTOCOL_WIFI.md), [USB protocol](docs/PROTOCOL_USB.md) |
 | build on it | [Contributing](CONTRIBUTING.md), [Architecture](docs/ARCHITECTURE.md), [open ideas](docs/ROADMAP.md) |
 | work with an AI coding tool | [AGENTS.md](AGENTS.md), most tools read it on their own |

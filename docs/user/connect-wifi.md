@@ -1,5 +1,7 @@
 # Connecting over Wi-Fi
 
+**Step by step for your camera:** [S5IIX](cameras/s5iix.md) · [GH6](cameras/gh6.md) · [GH5](cameras/gh5.md) · **[Several cameras in your own network](multicam-own-network.md)**
+
 There are two ways. Choose by the number of cameras:
 
 | | Camera's own network ("Direct") | Common network ("Via Network") |
@@ -14,7 +16,7 @@ There are two ways. Choose by the number of cameras:
 
 Switch off **sleep mode** on the camera. A sleeping camera does not accept the connection, or loses it in the middle of a take.
 
-*MENU/SET → Setup → Power Save Mode*: set **Sleep Mode** to OFF and, if your camera has it, **Sleep Mode(Wi-Fi)** to OFF. On the GH5 the menu is called *Economy*.
+*MENU/SET → Setup → Monitor / Display → Power Save Mode*: set **Sleep Mode** to OFF and, if your camera has it, **Sleep Mode(Wi-Fi)** to OFF. On the GH5 the menu is called *Economy*.
 
 ## Start remote shooting on the camera
 

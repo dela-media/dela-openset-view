@@ -4,6 +4,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com). Dates are yea
 
 ## Unreleased
 
+- Instructions step by step for S5IIX, GH6 and GH5, and for several cameras in one Wi-Fi network
+
 ## 0.3.1 – 2026-12-27
 
 - The app always starts in English. Other languages can be chosen on the About page
