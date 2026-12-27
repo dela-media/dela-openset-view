@@ -15,7 +15,7 @@ Many people are building an app like this on their own, from zero, for one phone
 
 | You want to | Start here |
 |---|---|
-| use the app on a Mac | [Installation](docs/user/installation.md) |
+| use the app on a Mac | **[Download](../../releases/latest)**, [Installation](docs/user/installation.md) |
 | know how Lumix cameras behave | **[What we learned](docs/KNOWLEDGE.md)**, [Wi-Fi protocol](docs/PROTOCOL_WIFI.md), [USB protocol](docs/PROTOCOL_USB.md) |
 | build on it | [Contributing](CONTRIBUTING.md), [Architecture](docs/ARCHITECTURE.md), [open ideas](docs/ROADMAP.md) |
 | work with an AI coding tool | [AGENTS.md](AGENTS.md), most tools read it on their own |

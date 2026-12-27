@@ -1,6 +1,6 @@
 # Installation
 
-There are two ways: download a finished package, or build the app yourself. Packages appear on the [Releases page](../../../../releases) as soon as the first version is published. Until then, please [build it](../BUILDING.md).
+There are two ways: download a finished package from the [Releases page](../../../../releases/latest), or [build the app yourself](../BUILDING.md).
 
 ## macOS (12 or newer)
 
