@@ -23,10 +23,10 @@ Switch off **sleep mode** on the camera. A sleeping camera does not accept the c
 | Camera | Menu |
 |---|---|
 | S5IIX | **MENU/SET → Setup → IN/OUT → LAN / Wi-Fi → Wi-Fi Function → Control With Smartphone** |
-| GH6 and other recent bodies | **MENU/SET → Setup → IN/OUT → Wi-Fi → Wi-Fi Function → New Connection → Remote Shooting & View** |
+| GH6 | **MENU/SET → Setup → IN/OUT → Wi-Fi → Wi-Fi Function → New Connection → Control With Smartphone** |
 | GH5 | **MENU/SET → Setup → Wi-Fi → Wi-Fi Function → New Connection → Remote Shooting & View** |
 
-Depending on the firmware the last entry is called *Control with Smartphone*. The camera now shows its network name (SSID) and waits.
+*Control With Smartphone* and *Remote Shooting & View* are two names for the same function. The camera now shows its network name (SSID) and waits.
 
 ## Way 1: one camera, directly
 

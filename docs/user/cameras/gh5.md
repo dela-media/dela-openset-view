@@ -43,12 +43,17 @@ The camera joins **your** Wi-Fi, for example at home or from a travel router. Yo
 **On the camera, once:**
 
 1. **MENU/SET → Setup → Wi-Fi → Wi-Fi Function → New Connection → Remote Shooting & View**
-   Depending on the firmware the last entry is called *Control with Smartphone*.
-2. The camera now shows its own network name. **Do not join it.** Press the **DISP.** button instead. This step is easy to miss, and without it the camera only offers a direct connection.
+2. The camera now waits for a phone and shows its own network name. **Do not join it.** Press **DISP.** instead. Without this step the camera only offers a direct connection.
 3. Choose **Via Network**.
-4. Choose **From List**. The camera searches for networks. **DISP.** searches again.
-5. Choose your Wi-Fi, enter its password, then *Set*. (*WPS* is the alternative if your router has such a button.)
-6. The camera connects and waits. Leave it on this screen.
+4. Choose **From List**. The camera searches for networks and lists them. Press **DISP.** to search again. Yours is not in the list? Choose **Manual Input** and enter its name.
+5. Pick your Wi-Fi and enter its password.
+6. The camera connects. Leave it waiting.
+
+Instead of *From List* there are also *WPS (Push-Button)* and *WPS (PIN code)*, for routers with WPS.
+
+> **Check your router:** the manual of the GH5 lists WPA2, WPA2/WPA and no encryption, but **not WPA3**. If your router only allows WPA3, switch it to WPA2 or to a mixed mode of WPA2 and WPA3.
+
+**Shortcut:** the **Wi-Fi button** (Fn7 at the time of purchase) replaces the way through the menu. Press **Wi-Fi**, then **DISP.**, then **New Connection → Remote Shooting & View**, then **DISP.** again, and go on with step 3.
 
 **In the app:**
 
@@ -60,7 +65,14 @@ The camera joins **your** Wi-Fi, for example at home or from a travel router. Yo
 
 **It worked if** you see the live picture and the green dot next to the name.
 
-**Next time** steps 1 to 3 are enough, the camera remembers the network. To choose another one, press **DISP.** after *Via Network*.
+**Next time** you do not need the password again, the camera has saved it. Choose one of these ways:
+
+- Steps 1 to 3 again. The camera connects to the last network by itself. For another one press **DISP.**
+- **Setup → Wi-Fi → Wi-Fi Function → Select a destination from History**, then the entry. Save an entry you need often: select it there, press the right cursor button and give it a name. It then appears under *Select a destination from Favorite*.
+
+**To disconnect on the camera:** switch to recording mode, then Setup → Wi-Fi → Wi-Fi Function → **Yes**.
+
+The password stays in the camera. Before you sell or lend it: **Setup → Reset Network Settings**.
 
 More than one camera? → [Several Lumix in one network](../multicam-own-network.md)
 
@@ -129,4 +141,4 @@ The first of our three cameras to answer a common start over Wi-Fi. Over USB all
 
 "Not tried" means exactly that. Please [report](../../../../../issues/new/choose) what you find out.
 
-Menus follow our own cameras and Panasonic's documentation: [Firmware 2.0, control over USB](https://av.jpn.support.panasonic.com/share2/eww/en/dsc/fts/pdf/GH5_V20_ENG.pdf), [Connecting via a wireless access point](https://www.manualslib.com/manual/1252486/Panasonic-Dc-Gh5.html?page=300), [Economy](https://www.manualslib.com/manual/1252486/Panasonic-Dc-Gh5.html?page=237). The wording can differ between firmware versions.
+Menu names are taken from Panasonic's manual for the GH5: [Changing the connection method](https://www.manualowl.com/m/Panasonic/LUMIX-GH5/Manual/624840?page=272), [Via Network](https://www.manualowl.com/m/Panasonic/LUMIX-GH5/Manual/624840?page=300), [From List](https://www.manualowl.com/m/Panasonic/LUMIX-GH5/Manual/624840?page=301), [History and Favorite](https://www.manualowl.com/m/Panasonic/LUMIX-GH5/Manual/624840?page=303), [Economy](https://www.manualslib.com/manual/1252486/Panasonic-Dc-Gh5.html?page=237), and from the [notes on firmware 2.0](https://av.jpn.support.panasonic.com/share2/eww/en/dsc/fts/pdf/GH5_V20_ENG.pdf) for USB.

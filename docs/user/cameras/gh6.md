@@ -40,13 +40,17 @@ The camera joins **your** Wi-Fi, for example at home or from a travel router. Yo
 
 **On the camera, once:**
 
-1. **MENU/SET → Setup → IN/OUT → Wi-Fi → Wi-Fi Function → New Connection → Remote Shooting & View**
-   Depending on the firmware the last entry is called *Control with Smartphone*.
-2. The camera now shows its own network name. **Do not join it.** Press the **DISP.** button instead. This step is easy to miss, and without it the camera only offers a direct connection.
-3. Choose **Via Network**.
-4. Choose **From List**. The camera searches for networks. **DISP.** searches again.
-5. Choose your Wi-Fi, enter its password, then *Set*. (*WPS* is the alternative if your router has such a button.)
-6. The camera connects and waits. Leave it on this screen.
+1. **MENU/SET → Setup → IN/OUT → Wi-Fi → Wi-Fi Function → New Connection → Control With Smartphone**
+   (Another Panasonic page calls the last entry *Remote Shooting & View*. It is the same one.)
+2. The camera now waits for a phone and shows its own network name. **Do not join it.** Press **DISP.** instead. Without this step the camera only offers a direct connection.
+3. Choose **Via Network** and press **MENU/SET**.
+4. Choose **From List**. The camera searches for networks and lists them. Press **DISP.** to search again. Yours is not in the list? Choose **Manual Input** and enter its name.
+5. Pick your Wi-Fi. Enter its password, then **Set**.
+6. The camera connects. Leave it waiting.
+
+Instead of *From List* there are also *WPS (Push-Button)* and *WPS (PIN code)*, for routers with WPS.
+
+The GH6 can use networks with **WPA3**, WPA2, WPA2/WPA or without encryption.
 
 **In the app:**
 
@@ -58,7 +62,14 @@ The camera joins **your** Wi-Fi, for example at home or from a travel router. Yo
 
 **It worked if** you see the live picture and the green dot next to the name.
 
-**Next time** steps 1 to 3 are enough, the camera remembers the network. To choose another one, press **DISP.** after *Via Network*.
+**Next time** choose one of these ways:
+
+- Steps 1 to 3 again. The camera connects to the last network by itself. For another one press **DISP.**
+- **Wi-Fi Function → Select a destination from History**, then the entry. Save an entry you need often: select it there, press the right cursor button and give it a name. It then appears under *Select a destination from Favorite*.
+
+**To disconnect on the camera:** Wi-Fi Function → **Yes**.
+
+The camera keeps the network. Before you sell or lend it, reset the network settings with *Reset* in the setup menu. That also deletes History and Favorite.
 
 More than one camera? → [Several Lumix in one network](../multicam-own-network.md)
 
@@ -66,7 +77,7 @@ More than one camera? → [Several Lumix in one network](../multicam-own-network
 
 Good for **one** camera on the road.
 
-1. **MENU/SET → Setup → IN/OUT → Wi-Fi → Wi-Fi Function → New Connection → Remote Shooting & View**
+1. **MENU/SET → Setup → IN/OUT → Wi-Fi → Wi-Fi Function → New Connection → Control With Smartphone**
 2. The camera shows its network name (SSID) and, if switched on, a password. You switch the password on under **MENU/SET → Setup → IN/OUT → Wi-Fi → Wi-Fi Setup → Wi-Fi Password**. Without it anybody nearby can join.
 3. Join this network on your computer, like any other Wi-Fi. "No internet" is correct.
 4. In the app: **Cameras → Search network**, then **Connect**.
@@ -76,7 +87,7 @@ Good for **one** camera on the road.
 
 ### The menu only offers a smartphone, not my Wi-Fi
 
-- **What we saw:** after *Remote Shooting & View* the GH6 shows its own network and waits for a phone. That anything else is possible is easy to overlook.
+- **What we saw:** after *Control With Smartphone* the GH6 shows its own network and waits for a phone. That anything else is possible is easy to overlook.
 - **What to do:** press **DISP.** on exactly this screen. Now *Via Network* and *Direct* appear.
 
 ### "The camera does not switch to recording mode" or "busy"
@@ -88,7 +99,7 @@ Good for **one** camera on the road.
 ### The camera stays in playback
 
 - **What we saw:** after several idle minutes the GH6 rejected recording mode with `err_critical`. We suspect that it was asleep, but did not measure that.
-- **What to do:** press the shutter button halfway, or switch the camera off and on, then start *Remote Shooting & View* again. Switch sleep mode off, so that it does not happen again.
+- **What to do:** press the shutter button halfway, or switch the camera off and on, then choose *Control With Smartphone → DISP. → Via Network* again. Switch sleep mode off, so that it does not happen again.
 
 ### The battery level is missing
 
@@ -105,7 +116,7 @@ The GH6 sometimes reports `-1/5`, which means "unknown". The app then hides the 
 | "Please confirm the connection on the camera" | the camera waits for you | Choose *Yes* on its display |
 | "The camera refused …" | *No* was chosen, or the camera gave up waiting | Start *New Connection* again on the camera, then reconnect. The app never asks twice by itself, that can lock up a Lumix |
 | "The camera accepts no connection. Please restart "Remote Shooting → Via Network" there." | an old session is still open | Start the connection again on the camera, or switch it off and on |
-| "The camera does not leave playback, perhaps it is asleep …" | rejected recording mode | Shutter button halfway, or off and on, then *Remote Shooting & View* again |
+| "The camera does not leave playback, perhaps it is asleep …" | rejected recording mode | Shutter button halfway, or off and on, then *Control With Smartphone → DISP. → Via Network* again |
 | "The camera is busy. Please close the message on the camera display." | a message waits on the camera | Close it, then **Checked, release** in the app |
 | "The camera is still occupied. Please switch it off and on again." | the last connection was not ended | Off and on |
 | "Radio gap: the camera keeps recording" | short loss of the signal | Nothing, the app continues by itself |
@@ -129,4 +140,4 @@ Answered a common start about 1.6 s after the GH5 over Wi-Fi (two takes), the sl
 
 "Not tried" means exactly that. Please [report](../../../../../issues/new/choose) what you find out.
 
-Menus follow our own cameras and Panasonic's documentation: [Wi-Fi connection of the DC-GH6](https://av.jpn.support.panasonic.com/support/global/cs/soft/lumix_sync/en/DC-GH6/connect_wf.html), [Via Network and Direct](https://eww.pavc.panasonic.co.jp/dscoi/DC-GH6/html/DC-GH6_DVQP2441_eng/0128.html), [Setup menu](https://eww.pavc.panasonic.co.jp/dscoi/DC-GH6/html/DC-GH6_DVQP2441_eng/0115.html). The wording can differ between firmware versions.
+Menu names are taken from Panasonic's manual for the GH6: [Connecting to a smartphone](https://eww.pavc.panasonic.co.jp/dscoi/DC-GH6/html/DC-GH6_DVQP2441_eng/0125.html), [Via Network, Direct, History](https://eww.pavc.panasonic.co.jp/dscoi/DC-GH6/html/DC-GH6_DVQP2441_eng/0128.html), [Setup menu](https://eww.pavc.panasonic.co.jp/dscoi/DC-GH6/html/DC-GH6_DVQP2441_eng/0115.html). The notes on the [firmware updates](https://eww.pavc.panasonic.co.jp/dscoi/DC-GH6/html/DC-GH6_DVQP2441_eng/0151.html) 2.0 to 3.0 list no change of these menus.

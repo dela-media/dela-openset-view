@@ -25,17 +25,24 @@ The way out is one button that is easy to overlook: on the screen where the came
 - **Use your own router.** At home the normal Wi-Fi is fine. On location take a small travel router, only for cameras and app. It needs no internet.
 - **No guest network.** Guest networks usually separate the devices from each other, and the app finds nothing. In the router this is also called *client isolation* or *AP isolation*.
 - Protect it with a password. Lumix cameras send their picture unencrypted, everybody in the same network can see it.
+- **Encryption:** WPA2, or a mixed mode of WPA2 and WPA3. The manual of the GH5 does not list WPA3.
 - **5 GHz** is usually less crowded than 2.4 GHz, if your cameras and your country allow it.
 
 ### 2. Every camera, once
 
 1. Switch off sleep mode. The menu for each camera is in its own instructions, see below.
 2. Turn the mode dial to video.
-3. Setup → Wi-Fi → **Wi-Fi Function → New Connection → Remote Shooting & View**
-   On the S5IIX: Setup → IN/OUT → LAN / Wi-Fi → **Wi-Fi Function → Control With Smartphone**
+3. Open the menu:
+
+   | Camera | Menu |
+   |---|---|
+   | S5IIX | Setup → IN/OUT → LAN / Wi-Fi → **Wi-Fi Function → Control With Smartphone** |
+   | GH6 | Setup → IN/OUT → Wi-Fi → **Wi-Fi Function → New Connection → Control With Smartphone** |
+   | GH5 | Setup → Wi-Fi → **Wi-Fi Function → New Connection → Remote Shooting & View** |
+
 4. The camera waits for a phone. Do not scan or join anything, press **DISP.**
 5. **Via Network → From List**. The camera lists the networks around it: pick yours, enter its password, connect. It saves both, so you do this only once.
-6. The camera reports that the network connection is complete and may ask you to start LUMIX Sync. Do not start it, leave the camera on this screen.
+6. Leave the camera waiting. The S5IIX reports "The network connection is complete" and asks you to start LUMIX Sync: do not start it.
 
 Exact menus and known problems:
 
@@ -44,7 +51,7 @@ Exact menus and known problems:
 | S5IIX | [cameras/s5iix.md](cameras/s5iix.md) |
 | GH6 | [cameras/gh6.md](cameras/gh6.md) |
 | GH5 | [cameras/gh5.md](cameras/gh5.md) |
-| others | very similar, please [report](../../../../issues/new/choose) differences |
+| others | not tried by us, please [report](../../../../issues/new/choose) differences |
 
 ### 3. The app
 
@@ -72,7 +79,7 @@ Go through this list from the top:
 2. Did you press **DISP.** and choose *Via Network*? If the camera shows its own network name, it is still waiting for a direct connection.
 3. Are camera and computer in the same network, not in a guest network?
 4. Is another program or phone connected, for example LUMIX Sync on a phone nearby? Quit it.
-5. Search a second time. The GH5 needs that sometimes.
+5. Search a second time. The answer of a camera can get lost.
 6. Look up the address of the camera in your router and enter it under **Cameras → IP address**.
 7. Is the app allowed to use the local network? On the Mac: System Settings → Privacy & Security → Local Network.
 8. Open **Log**. It says which networks were searched and what answered.
