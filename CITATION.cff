@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use or build on this software, please name its origin."
+title: "dela OpenSet View"
+abstract: "Camera monitor and multi-camera control for Panasonic Lumix over USB and Wi-Fi."
+type: software
+authors:
+  - given-names: Felix
+    family-names: Klein
+    affiliation: dela-media
+    email: felix@dela-media.com
+repository-code: "https://github.com/dela-media/dela-openset-view"
+url: "https://dela-media.com"
+license: GPL-3.0-or-later
+version: 0.3.1
+date-released: 2026-12-27

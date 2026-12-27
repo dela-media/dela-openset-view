@@ -1,0 +1,11 @@
+target/
+build.log
+*.app
+.DS_Store
+._*
+.smbdelete*
+*.zip
+node_modules/
+app/gen/
+app/android-usb/android/.tauri/
+app/android-usb/permissions/

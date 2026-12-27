@@ -1,0 +1,19 @@
+name: Idea
+description: Something the app should be able to do.
+labels: [idea]
+body:
+  - type: textarea
+    id: situation
+    attributes: { label: "In which situation on the set do you need it?" }
+    validations: { required: true }
+  - type: textarea
+    id: idea
+    attributes: { label: "What should the app do?" }
+    validations: { required: true }
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Can you help?
+      options:
+        - label: I can test it with a camera
+        - label: I would like to program it

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "dela OpenSet View",
+  "mainBinaryName": "dela-openset-view",
+  "identifier": "com.dela-media.monitor",
+  "build": { "frontendDist": "../ui" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [{
+      "label": "main", "title": "dela OpenSet View",
+      "width": 1440, "height": 900, "minWidth": 720, "minHeight": 480,
+      "backgroundColor": "#0a0a0f", "theme": "Dark",
+      "acceptFirstMouse": true
+    }],
+    "security": { "csp": "default-src 'self'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; connect-src 'self' ipc: http://ipc.localhost" }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["app", "dmg", "nsis", "appimage", "deb"],
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
+    "category": "Video",
+    "publisher": "dela-media",
+    "homepage": "https://dela-media.com",
+    "copyright": "© 2026 Felix Klein, dela-media.com",
+    "license": "GPL-3.0-or-later",
+    "resources": { "../LICENSE": "LICENSE", "../NOTICE": "NOTICE" },
+    "shortDescription": "Camera monitor and multi-camera control for Panasonic Lumix",
+    "longDescription": "Monitor, scopes, LUTs, touch focus and common recording start for Panasonic Lumix cameras over USB and Wi-Fi. Unofficial, not made by Panasonic.",
+    "macOS": { "minimumSystemVersion": "12.0", "signingIdentity": "-" },
+    "iOS": { "minimumSystemVersion": "15.0", "frameworks": ["ImageCaptureCore"] },
+    "android": { "minSdkVersion": 24 },
+    "linux": { "deb": { "files": { "/usr/lib/udev/rules.d/70-lumix-tether.rules": "../packaging/linux/70-lumix-tether.rules" } } }
+  }
+}

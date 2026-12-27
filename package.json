@@ -1,0 +1,18 @@
+{
+  "name": "dela-openset-view",
+  "private": true,
+  "description": "Tools for building the app. The interface itself needs no packages.",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "tauri": "tauri",
+    "browser": "cargo run --release -p dela-core --example dev",
+    "check": "cargo fmt --all --check && cargo clippy -p dela-core --all-targets --locked -- -D warnings && cargo test -p dela-core --release --locked && node tools/check-lang.mjs && node tools/check-docs.mjs"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

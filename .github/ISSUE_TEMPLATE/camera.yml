@@ -1,0 +1,42 @@
+name: Camera report
+description: What works with your Lumix? No programming needed.
+labels: [camera]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please test with an empty card and not on a job.
+        If a camera freezes: pull the battery briefly, stop testing and tell us what you did last.
+  - type: input
+    id: camera
+    attributes: { label: "Camera and firmware", placeholder: "DC-GH6, 2.4" }
+    validations: { required: true }
+  - type: dropdown
+    id: platform
+    attributes: { label: "Platform", options: [macOS, Windows, Linux, Android, iPhone, iPad] }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: "System version and app version", placeholder: "Android 16, app 0.3.0" }
+    validations: { required: true }
+  - type: dropdown
+    id: connection
+    attributes: { label: "Connection", options: ["USB", "Wi-Fi, camera's own network", "Wi-Fi, via network"] }
+    validations: { required: true }
+  - type: checkboxes
+    id: works
+    attributes:
+      label: This works
+      options:
+        - label: Live view
+        - label: Start and stop recording, clip is on the card
+        - label: Touch focus
+        - label: ISO
+        - label: Iris
+        - label: White balance
+        - label: Recording format shown correctly
+  - type: textarea
+    id: notes
+    attributes:
+      label: What does not work?
+      description: Messages, and the CSV from "Log → Save as CSV". It contains the name of your camera, local addresses and your markers. Please read it before you attach it.

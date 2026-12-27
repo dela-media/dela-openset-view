@@ -1,0 +1,2 @@
+# Lets the person at the screen use a Panasonic Lumix in USB mode "PC (Tether)" without root.
+SUBSYSTEM=="usb", ATTR{idVendor}=="04da", ATTR{idProduct}=="2382", MODE="0660", TAG+="uaccess"

@@ -1,0 +1,19 @@
+name: Problem
+description: Something does not work as expected.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: "What happened, and what did you expect?" }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: "How can we repeat it?", description: "Does it also happen with the simulator?" }
+    validations: { required: true }
+  - type: input
+    id: system
+    attributes: { label: "Platform, app version, camera and connection", placeholder: "Windows 11, app 0.3.0, S5II over USB" }
+    validations: { required: true }
+  - type: textarea
+    id: log
+    attributes: { label: 'CSV from "Log → Save as CSV"' }

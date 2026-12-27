@@ -1,0 +1,90 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later
+     Copyright (C) 2026 Felix Klein (dela-media) and contributors -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0f">
+<title>dela OpenSet View</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <button class="brand" id="btn-about" title="About this app"><i></i><span>dela OpenSet View</span></button>
+  <div class="seg" id="mode" role="tablist" aria-label="View">
+    <button data-mode="monitor" role="tab">Monitor</button>
+    <button data-mode="multiview" role="tab">Multiview</button>
+  </div>
+  <div id="guard" role="status"></div>
+  <button class="btn" id="btn-log">Log</button>
+  <button class="btn" id="btn-cams">Cameras</button>
+</header>
+
+<main>
+  <section id="stage" aria-label="Camera pictures">
+    <div id="empty">
+      <h1>No camera connected</h1>
+      <p><b>USB-C:</b> <span>Plug in the camera and choose the USB mode "PC (Tether)" on it. It appears on its own.</span></p>
+      <p><b>Wi-Fi, one camera:</b> <span>Start "Remote Shooting" on the camera and join the camera's own network with this device. Then search here.</span></p>
+      <p><b>Wi-Fi, several cameras:</b> <span>On the camera press DISP again and choose "Via Network", so that all of them use the same Wi-Fi. Then search here.</span></p>
+      <div class="row"><button class="btn primary" data-act="search">Search in Wi-Fi</button><button class="btn" data-act="sim">Try with the simulator</button></div>
+    </div>
+  </section>
+
+  <aside id="panel" hidden>
+    <button class="btn small" id="panel-close" aria-label="Close">✕</button>
+    <div id="p-cams">
+      <h2>Cameras</h2>
+      <div id="cam-list"></div>
+      <h3>Connect over Wi-Fi</h3>
+      <button class="btn wide" data-act="search">Search network</button>
+      <div id="found"></div>
+      <form id="add"><input id="ip" placeholder="IP address, e.g. 192.168.1.20" aria-label="IP address of the camera" autocomplete="off" inputmode="decimal"><button class="btn">Connect</button></form>
+      <h3>Test without a camera</h3>
+      <div class="row"><button class="btn" data-act="sim">3 simulated cameras</button><button class="btn" data-act="sim4">4</button></div>
+    </div>
+    <div id="p-log">
+      <h2>Log</h2>
+      <form id="mark"><input id="mark-text" placeholder="Marker, e.g. good take" aria-label="Marker" autocomplete="off"><button class="btn">Set</button></form>
+      <h3>Recordings</h3>
+      <div id="takes"></div>
+      <h3>Events</h3>
+      <div id="events"></div>
+      <button class="btn wide" id="tcscan" title="Reads all value groups of the camera shown without changing anything">Search for timecode</button>
+      <button class="btn wide" id="export">Save as CSV</button>
+    </div>
+    <div id="p-about">
+      <h2>dela OpenSet View</h2>
+      <p class="muted" id="version"></p>
+      <p>Camera monitor and multi-camera control for Panasonic Lumix.</p>
+      <button class="btn wide" id="homepage">dela-media.com</button>
+      <label class="pick wide"><span>Language</span><select id="lang"></select></label>
+      <p class="muted">Created by Felix Klein, dela-media. © 2026 Felix Klein and contributors.</p>
+      <p class="muted">Free software under the GNU General Public License, version 3 or later. You may use, change and pass it on under its terms. There is no warranty.</p>
+      <button class="btn wide" id="source">Source code and license</button>
+      <p class="muted">Unofficial, not made or supported by Panasonic. LUMIX is a trademark of Panasonic Holdings Corporation. Use at your own risk.</p>
+      <p class="muted">The app sends nothing to the internet.</p>
+    </div>
+  </aside>
+</main>
+
+<footer class="bar">
+  <div class="tools">
+    <label class="pick"><span>Signal</span><select id="input"><option value="vlog">V-Log</option><option value="709">Rec.709</option></select></label>
+    <label class="pick"><span>LUT</span><select id="lut"></select></label>
+    <button class="tool" data-tool="false" title="F">False Color</button>
+    <span class="combo"><button class="tool" data-tool="zebra" title="Z">Zebra</button><input type="range" id="zebra-level" min="40" max="100" aria-label="Zebra level"><output id="zebra-out"></output></span>
+    <span class="combo"><button class="tool" data-tool="peak" title="P">Peaking</button><input type="range" id="peak-level" min="1" max="100" aria-label="Peaking sensitivity"></span>
+    <button class="tool" data-tool="zoom" title="X">Magnifier</button>
+    <label class="pick"><span>Frame</span><select id="guide"><option value="">Off</option><option value="thirds">Thirds</option><option value="2.39">2.39:1</option><option value="1.85">1.85:1</option><option value="1">1:1</option><option value="0.8">4:5</option><option value="0.5625">9:16</option></select></label>
+    <label class="pick"><span>Scope</span><select id="scope"><option value="">Off</option><option value="wave">Waveform</option><option value="parade">RGB parade</option><option value="vector">Vectorscope</option><option value="hist">Histogram</option></select></label>
+    <button class="tool" data-tool="post" title="Measure before or after the LUT">after LUT</button>
+  </div>
+  <button id="rec" disabled><i></i><span>REC</span></button>
+</footer>
+<input type="file" id="cube" accept=".cube" multiple hidden>
+<div id="toasts" role="status" aria-live="polite"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
