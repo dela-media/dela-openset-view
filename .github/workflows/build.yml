@@ -130,7 +130,7 @@ jobs:
           path: out
       - name: Licenses of the libraries
         run: rustup update stable && cargo fetch --locked && node tools/third-party.mjs > out/THIRD-PARTY-LICENSES.txt
-      - name: Draft, a person checks and publishes it
+      - name: Attach to the release, or prepare a draft that a person checks and publishes
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ github.ref_name }}
@@ -144,4 +144,9 @@ jobs:
           done
           ls -l assets
           (cd assets && sha256sum -- * > /tmp/SHA256SUMS.txt && mv /tmp/SHA256SUMS.txt .)
-          gh release create "$TAG" --draft --prerelease --title "dela OpenSet View ${TAG#v}" --notes-file .github/release-notes.md assets/*
+          # A release made on the website, together with its tag, only gets the packages.
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            gh release upload "$TAG" assets/* --clobber
+          else
+            gh release create "$TAG" --draft --prerelease --title "dela OpenSet View ${TAG#v}" --notes-file .github/release-notes.md assets/*
+          fi

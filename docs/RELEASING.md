@@ -5,7 +5,7 @@
 3. **CAMERAS.md:** up to date?
 4. **Try it** with at least one real camera on macOS, over USB and Wi-Fi: connect, record, stop, reconnect, quit.
 5. Commit to `main` and wait until *Check* is green.
-6. **Tag:** `git tag v0.3.1 && git push origin v0.3.1`. The workflow *Build* creates packages for all platforms, installs and starts those for computers, and prepares a **draft** release with the text from `.github/release-notes.md`.
+6. **Tag:** `git tag v0.3.1 && git push origin v0.3.1`. The workflow *Build* creates packages for all platforms, installs and starts those for computers, and prepares a **draft** release with the text from `.github/release-notes.md`. If you create the release with its tag on the website instead, the packages are attached to it.
 7. Download the packages, start at least one of them, write the notes, publish the draft.
 
 The workflow also attaches `THIRD-PARTY-LICENSES.txt`, made by `node tools/third-party.mjs`. It has to accompany the packages, because they contain the libraries.
