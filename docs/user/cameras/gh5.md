@@ -43,6 +43,7 @@ The camera joins **your** Wi-Fi, for example at home or from a travel router. Yo
 **On the camera, once:**
 
 1. **MENU/SET → Setup → Wi-Fi → Wi-Fi Function → New Connection → Remote Shooting & View**
+   (In a German menu the last entry is called *Aufnahme & Ansicht über Fernbedienung*.)
 2. The camera now waits for a phone and shows its own network name. **Do not join it.** Press **DISP.** instead. Without this step the camera only offers a direct connection.
 3. Choose **Via Network**.
 4. Choose **From List**. The camera searches for networks and lists them. Press **DISP.** to search again. Yours is not in the list? Choose **Manual Input** and enter its name.
@@ -141,4 +142,4 @@ The first of our three cameras to answer a common start over Wi-Fi. Over USB all
 
 "Not tried" means exactly that. Please [report](../../../../../issues/new/choose) what you find out.
 
-Menu names are taken from Panasonic's manual for the GH5: [Changing the connection method](https://www.manualowl.com/m/Panasonic/LUMIX-GH5/Manual/624840?page=272), [Via Network](https://www.manualowl.com/m/Panasonic/LUMIX-GH5/Manual/624840?page=300), [From List](https://www.manualowl.com/m/Panasonic/LUMIX-GH5/Manual/624840?page=301), [History and Favorite](https://www.manualowl.com/m/Panasonic/LUMIX-GH5/Manual/624840?page=303), [Economy](https://www.manualslib.com/manual/1252486/Panasonic-Dc-Gh5.html?page=237), and from the [notes on firmware 2.0](https://av.jpn.support.panasonic.com/share2/eww/en/dsc/fts/pdf/GH5_V20_ENG.pdf) for USB.
+Menu names are taken from Panasonic's manual for the GH5: [Changing the connection method](https://www.manualowl.com/m/Panasonic/LUMIX-GH5/Manual/624840?page=272), [Via Network](https://www.manualowl.com/m/Panasonic/LUMIX-GH5/Manual/624840?page=300), [From List](https://www.manualowl.com/m/Panasonic/LUMIX-GH5/Manual/624840?page=301), [History and Favorite](https://www.manualowl.com/m/Panasonic/LUMIX-GH5/Manual/624840?page=303), [Economy](https://www.manualslib.com/manual/1252486/Panasonic-Dc-Gh5.html?page=237), and from the [notes on firmware 2.0](https://av.jpn.support.panasonic.com/share2/eww/en/dsc/fts/pdf/GH5_V20_ENG.pdf) for USB. The entry *Remote Shooting & View* was checked on the camera on 28 December 2026.

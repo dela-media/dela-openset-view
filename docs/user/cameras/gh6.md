@@ -41,7 +41,7 @@ The camera joins **your** Wi-Fi, for example at home or from a travel router. Yo
 **On the camera, once:**
 
 1. **MENU/SET → Setup → IN/OUT → Wi-Fi → Wi-Fi Function → New Connection → Control With Smartphone**
-   (Another Panasonic page calls the last entry *Remote Shooting & View*. It is the same one.)
+   (Some of Panasonic's pages call the last entry *Remote Shooting & View*. On our GH6 with firmware 3.01 it is *Control With Smartphone*.)
 2. The camera now waits for a phone and shows its own network name. **Do not join it.** Press **DISP.** instead. Without this step the camera only offers a direct connection.
 3. Choose **Via Network** and press **MENU/SET**.
 4. Choose **From List**. The camera searches for networks and lists them. Press **DISP.** to search again. Yours is not in the list? Choose **Manual Input** and enter its name.
@@ -140,4 +140,4 @@ Answered a common start about 1.6 s after the GH5 over Wi-Fi (two takes), the sl
 
 "Not tried" means exactly that. Please [report](../../../../../issues/new/choose) what you find out.
 
-Menu names are taken from Panasonic's manual for the GH6: [Connecting to a smartphone](https://eww.pavc.panasonic.co.jp/dscoi/DC-GH6/html/DC-GH6_DVQP2441_eng/0125.html), [Via Network, Direct, History](https://eww.pavc.panasonic.co.jp/dscoi/DC-GH6/html/DC-GH6_DVQP2441_eng/0128.html), [Setup menu](https://eww.pavc.panasonic.co.jp/dscoi/DC-GH6/html/DC-GH6_DVQP2441_eng/0115.html). The notes on the [firmware updates](https://eww.pavc.panasonic.co.jp/dscoi/DC-GH6/html/DC-GH6_DVQP2441_eng/0151.html) 2.0 to 3.0 list no change of these menus.
+Menu names are taken from Panasonic's manual for the GH6: [Connecting to a smartphone](https://eww.pavc.panasonic.co.jp/dscoi/DC-GH6/html/DC-GH6_DVQP2441_eng/0125.html), [Via Network, Direct, History](https://eww.pavc.panasonic.co.jp/dscoi/DC-GH6/html/DC-GH6_DVQP2441_eng/0128.html), [Setup menu](https://eww.pavc.panasonic.co.jp/dscoi/DC-GH6/html/DC-GH6_DVQP2441_eng/0115.html). The notes on the [firmware updates](https://eww.pavc.panasonic.co.jp/dscoi/DC-GH6/html/DC-GH6_DVQP2441_eng/0151.html) 2.0 to 3.0 list no change of these menus. The entry *Control With Smartphone* was checked on the camera on 28 December 2026.
