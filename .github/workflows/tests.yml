@@ -1,0 +1,54 @@
+name: Tests
+
+# Only runs when code changes. Text changes do not need a Mac, and those are scarce on GitHub:
+# a job that finds none within 15 minutes counts as failed.
+on:
+  push:
+    branches: [main]
+    paths: &code
+      - "core/**"
+      - "app/android-usb/**"
+      - "ui/lang/**"
+      - "Cargo.toml"
+      - "Cargo.lock"
+      - ".github/workflows/tests.yml"
+  pull_request:
+    paths: *code
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # Camera rules, protocol and simulator on all three desktop systems.
+  # The phone versions of the core are checked along the way, without building the whole app.
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-latest, phone: aarch64-linux-android }
+          - { os: macos-latest, phone: aarch64-apple-ios }
+          - { os: windows-latest }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: rustup update stable
+      - run: rustup component add clippy
+      - if: matrix.phone
+        run: rustup target add ${{ matrix.phone }}
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo clippy -p dela-core --all-targets --locked -- -D warnings
+      - run: cargo test -p dela-core --release --locked
+      - name: Phone version of the core
+        if: matrix.phone
+        run: cargo clippy -p dela-core --target ${{ matrix.phone }} --locked -- -D warnings
+      - name: Documentation of the code
+        if: matrix.os == 'ubuntu-latest'
+        run: cargo doc -p dela-core --no-deps --locked
+        env:
+          RUSTDOCFLAGS: -D warnings
